@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Qlo Design Tokens
+ * Sourced from getqlo.com production CSS (--qlo-* variables)
+ */
+@theme {
+  /* Brand */
+  --color-brand: #fd5215;
+  --color-brand-hover: #e04408;
+  --color-brand-tint: #fff3f0;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Neutrals — Qlo uses the slate scale; navy is their heading color */
+  --color-navy: #0f172a;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f8fafc;
+  --color-surface-muted: #f1f5f9;
+  --color-line: #e2e8f0;
+  --color-line-input: #cbd5e1;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Semantic */
+  --color-warning: #f59e0b;
+  --color-warning-tint: #fffbeb;
+  --color-destructive: #e11d48;
+  --color-destructive-dark: #c40029;
+  --color-success: #10b981;
+  --color-success-tint: #ecfdf5;
+
+  /* Typography — Poppins primary, Inter secondary (Qlo official) */
+  --font-sans: var(--font-poppins), ui-sans-serif, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, sans-serif;
+  --font-mono: "SF Mono", "Fira Code", "Cascadia Code", ui-monospace, monospace;
+
+  /* Radius — Qlo official scale */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+
+  /* Shadows — Qlo's blue-tinted shadows */
+  --shadow-card: 0px 10px 25px -5px rgba(45, 77, 108, 0.1);
+  --shadow-overlay: 0px 20px 25px -5px rgba(45, 77, 108, 0.15);
+  --shadow-ring: 0px 0px 0px 1px rgba(0, 0, 0, 0.09);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-surface-subtle);
+  color: var(--color-navy);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+}
+
+/* Monetary values and policy numbers align in tables */
+.tabular {
+  font-variant-numeric: tabular-nums;
 }
