@@ -8,7 +8,7 @@ import {
   FileSearch,
   FileCheck2,
   XCircle,
-  Palette,
+  CircleHelp,
   Search,
 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -94,16 +94,16 @@ export function AppShell({ children }: { children: ReactNode }) {
         {/* Footer */}
         <div className="border-t border-line px-3 py-3">
           <Link
-            href="/design-system"
+            href="/how-it-works"
             className={clsx(
               "flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium font-sans transition-colors",
-              pathname === "/design-system"
+              pathname === "/how-it-works"
                 ? "bg-brand-tint text-brand"
                 : "text-slate-600 hover:bg-surface-subtle hover:text-navy",
             )}
           >
-            <Palette className="size-4" strokeWidth={2} />
-            Design System
+            <CircleHelp className="size-4" strokeWidth={2} />
+            How it works
           </Link>
           <p className="mt-3 px-3 text-[10px] leading-4 text-slate-400">
             Concept prototype — not affiliated with Qlo. Built by a candidate.
